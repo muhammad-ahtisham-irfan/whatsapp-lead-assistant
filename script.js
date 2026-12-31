@@ -97,23 +97,23 @@ function replyTemplates(businessKey) {
   var b = BUSINESSES[businessKey] || BUSINESSES.shop;
   var sets = {
     salon: [
-      ["Price inquiry", "Assalam-o-Alaikum! Thanks for messaging [Salon Name] 💇\nOur [service] starts from [price]. Would you like me to book a slot for you today or tomorrow?"],
-      ["Booking", "Perfect, I can book that for you. Please share your name and preferred time, and I will confirm your appointment right away ✅"],
+      ["Price inquiry", "Assalam-o-Alaikum! Thanks for messaging [Salon Name] \nOur [service] starts from [price]. Would you like me to book a slot for you today or tomorrow?"],
+      ["Booking", "Perfect, I can book that for you. Please share your name and preferred time, and I will confirm your appointment right away "],
       ["Follow-up", "Hi [Name], just checking — would you still like to book your [service]? We have slots open [today/tomorrow]. Reply YES and I will reserve one for you."]
     ],
     clinic: [
       ["Appointment inquiry", "Assalam-o-Alaikum, thank you for contacting [Clinic Name].\nFor [service/doctor], available timings are [timings]. Which day suits you best?"],
-      ["Booking confirmation", "Your appointment is confirmed for [date] at [time] ✅ Please arrive 10 minutes early and bring your previous reports if any."],
+      ["Booking confirmation", "Your appointment is confirmed for [date] at [time] Please arrive 10 minutes early and bring your previous reports if any."],
       ["Follow-up", "Hi [Name], this is [Clinic Name]. How are you feeling after your visit? If you need a follow-up appointment, reply here and we will arrange it."]
     ],
     gym: [
-      ["Membership inquiry", "Assalam-o-Alaikum! Thanks for your interest in [Gym Name] 🏋️\nMonthly membership is [price], and your first trial session is free. Want me to book your trial?"],
-      ["Trial booking", "Great choice! Your free trial is booked for [date] at [time]. Please bring workout shoes and a towel. See you there 💪"],
+      ["Membership inquiry", "Assalam-o-Alaikum! Thanks for your interest in [Gym Name] \nMonthly membership is [price], and your first trial session is free. Want me to book your trial?"],
+      ["Trial booking", "Great choice! Your free trial is booked for [date] at [time]. Please bring workout shoes and a towel. See you there "],
       ["Follow-up", "Hi [Name], how was your trial session? If you join this week, I can lock the current offer for you. Reply JOIN and I will set it up."]
     ],
     restaurant: [
-      ["Menu / order inquiry", "Assalam-o-Alaikum! Welcome to [Restaurant Name] 🍽️\nHere is our menu: [link/photo]. Tell me what you would like to order and I will confirm the total + delivery time."],
-      ["Table booking", "Perfect, I can reserve a table for [number] people on [date] at [time]. Please share your name and I will confirm right away ✅"],
+      ["Menu / order inquiry", "Assalam-o-Alaikum! Welcome to [Restaurant Name] \nHere is our menu: [link/photo]. Tell me what you would like to order and I will confirm the total + delivery time."],
+      ["Table booking", "Perfect, I can reserve a table for [number] people on [date] at [time]. Please share your name and I will confirm right away "],
       ["Follow-up", "Hi [Name], thanks for ordering from [Restaurant Name]! How was your food? Reply with your feedback — and ask about today's special offer."]
     ],
     agency: [
@@ -122,8 +122,8 @@ function replyTemplates(businessKey) {
       ["Meeting booking", "That works. I can do a short call on [date] at [time] to understand your goals. Please confirm and I will send the details."]
     ],
     shop: [
-      ["Product / price inquiry", "Assalam-o-Alaikum! Thanks for messaging [Shop Name] 🛍️\nYes, [product] is available for [price]. Would you like delivery or pickup?"],
-      ["Order confirmation", "Your order is confirmed ✅ [Product] — [price]. Delivery expected [time]. We will message you when it is on the way."],
+      ["Product / price inquiry", "Assalam-o-Alaikum! Thanks for messaging [Shop Name] \nYes, [product] is available for [price]. Would you like delivery or pickup?"],
+      ["Order confirmation", "Your order is confirmed [Product] — [price]. Delivery expected [time]. We will message you when it is on the way."],
       ["Follow-up", "Hi [Name], your order should have reached you. Everything okay? If you need anything else, just reply here — happy to help."]
     ]
   };
@@ -221,7 +221,7 @@ if (typeof document !== "undefined") {
     function copyText(text, button) {
       function done() {
         var old = button.textContent;
-        button.textContent = "Copied ✅";
+        button.textContent = "Copied";
         setTimeout(function () { button.textContent = old; }, 1800);
       }
       if (navigator.clipboard && navigator.clipboard.writeText) {

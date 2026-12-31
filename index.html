@@ -3,151 +3,150 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>WhatsApp Lead Assistant — Demo | Muhammad Ahtisham Irfan</title>
-<meta name="description" content="Demo smart assistant that turns a small business problem into a WhatsApp lead message, a solution outline, and ready reply templates. Built by Muhammad Ahtisham Irfan, Front-End Developer & Virtual Assistant.">
-<meta property="og:title" content="WhatsApp Lead Assistant — Demo">
-<meta property="og:description" content="Pick your business type and problem. Get a ready WhatsApp message, a solution outline, and first-reply templates in under a minute.">
-<meta property="og:type" content="website">
+<title>WhatsApp Lead Assistant — Muhammad Ahtisham Irfan</title>
+<meta name="description" content="Answer four questions about your business. Get a ready WhatsApp message, a solution outline, and first-reply templates. A working demo by Muhammad Ahtisham Irfan.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="site-header">
-  <a class="brand" href="#top" aria-label="WhatsApp Lead Assistant home">
-    <span class="brand-mark" aria-hidden="true">💬</span>
-    <span>WhatsApp Lead Assistant</span>
-    <span class="demo-badge">DEMO</span>
-  </a>
-  <a class="header-cta" href="https://wa.me/923079783046?text=Hi%20Ahtisham%2C%20I%20saw%20your%20WhatsApp%20Lead%20Assistant%20demo%20and%20want%20this%20for%20my%20business" target="_blank" rel="noopener">Chat on WhatsApp</a>
+
+<nav>
+  <div class="wrap nav-in">
+    <a class="wordmark" href="#top">WhatsApp Lead Assistant <span>— a working demo</span></a>
+    <div class="nav-links">
+      <a class="hide-m" href="#how">How it works</a>
+      <a class="cta" href="https://wa.me/923079783046?text=Hi%20Ahtisham%2C%20I%20saw%20your%20WhatsApp%20Lead%20Assistant%20demo" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+</nav>
+
+<div class="wrap" id="top">
+
+<header class="hero">
+  <p class="kicker">For salons, clinics, gyms, restaurants, agencies, shops</p>
+  <h1>Your next customer is already on WhatsApp. <em>Meet them properly.</em></h1>
+  <p class="lede">Answer four questions about your business. This page writes the message, outlines the fix, and drafts the first replies — so the conversation starts explained, not with a bare &ldquo;hi&rdquo;.</p>
+  <p class="honest">An honest note: this demo runs on rules, not an AI service. Nothing you enter leaves this page. It shows exactly how the real system would feel to your customer.</p>
 </header>
 
-<main id="top">
-  <section class="hero">
-    <p class="eyebrow">For salons · clinics · gyms · restaurants · agencies · shops</p>
-    <h1>Turn your business problem into a WhatsApp lead.</h1>
-    <p class="hero-sub">Answer 4 quick questions. This smart demo assistant builds your ready-to-send WhatsApp message, a clear solution outline, and first-reply templates your business can use today.</p>
-    <p class="honest-note">Honest note: this is a <strong>rule-based smart assistant demo</strong> — no AI API is running behind it. It shows exactly how an AI-ready lead system can work for your business.</p>
-  </section>
+<section class="assistant" aria-labelledby="assistant-title">
+  <div class="sec-head">
+    <span class="sec-no">01</span><h2 id="assistant-title">Build my solution</h2>
+    <p class="sec-note" id="progress-text">Step 1 of 4</p>
+  </div>
+  <div class="progress" role="progressbar" aria-valuemin="1" aria-valuemax="4" aria-valuenow="1" id="progress-bar"><span id="progress-fill"></span></div>
 
-  <section class="assistant" aria-labelledby="assistant-title">
-    <div class="assistant-head">
-      <h2 id="assistant-title">Build my solution</h2>
-      <p class="progress-label"><span id="progress-text">Step 1 of 4</span></p>
-      <div class="progress" role="progressbar" aria-valuemin="1" aria-valuemax="4" aria-valuenow="1" id="progress-bar">
-        <span id="progress-fill"></span>
+  <form id="assistant-form" novalidate>
+    <fieldset class="step is-active" data-step="1">
+      <legend>What type of business do you run?</legend>
+      <div class="options">
+        <label class="option"><input type="radio" name="business" value="salon"><span>Salon / Beauty</span></label>
+        <label class="option"><input type="radio" name="business" value="clinic"><span>Clinic / Health</span></label>
+        <label class="option"><input type="radio" name="business" value="gym"><span>Gym / Fitness</span></label>
+        <label class="option"><input type="radio" name="business" value="restaurant"><span>Restaurant / Food</span></label>
+        <label class="option"><input type="radio" name="business" value="agency"><span>Agency / Services</span></label>
+        <label class="option"><input type="radio" name="business" value="shop"><span>Shop / Store</span></label>
       </div>
+    </fieldset>
+
+    <fieldset class="step" data-step="2" hidden>
+      <legend>What is your biggest problem right now?</legend>
+      <div class="options">
+        <label class="option"><input type="radio" name="problem" value="no-website"><span>No website, or a weak one</span></label>
+        <label class="option"><input type="radio" name="problem" value="slow-replies"><span>Replies to customers are too slow</span></label>
+        <label class="option"><input type="radio" name="problem" value="no-leads"><span>Not enough leads or customers</span></label>
+        <label class="option"><input type="radio" name="problem" value="social-inactive"><span>Social media has gone quiet</span></label>
+        <label class="option"><input type="radio" name="problem" value="manual-booking"><span>Bookings and follow-ups are manual</span></label>
+      </div>
+    </fieldset>
+
+    <fieldset class="step" data-step="3" hidden>
+      <legend>How do customers reach you today?</legend>
+      <div class="options">
+        <label class="option"><input type="radio" name="channel" value="whatsapp"><span>Mostly WhatsApp</span></label>
+        <label class="option"><input type="radio" name="channel" value="calls"><span>Mostly phone calls</span></label>
+        <label class="option"><input type="radio" name="channel" value="social"><span>Instagram / Facebook messages</span></label>
+        <label class="option"><input type="radio" name="channel" value="walkin"><span>Mostly walk-ins</span></label>
+      </div>
+    </fieldset>
+
+    <fieldset class="step" data-step="4" hidden>
+      <legend>What would you want first?</legend>
+      <div class="options">
+        <label class="option"><input type="radio" name="priority" value="fast-start"><span>A fast start — one small task</span></label>
+        <label class="option"><input type="radio" name="priority" value="full-system"><span>The full system — website, WhatsApp, social</span></label>
+        <label class="option"><input type="radio" name="priority" value="ongoing-help"><span>Ongoing help — assistant / social media</span></label>
+      </div>
+      <label class="name-field" for="business-name">Business name <span>(optional)</span>
+        <input type="text" id="business-name" name="businessName" autocomplete="organization" placeholder="e.g. Noor Salon, Okara">
+      </label>
+    </fieldset>
+
+    <p class="form-error" id="form-error" role="alert" hidden></p>
+
+    <div class="form-actions">
+      <button type="button" class="btn btn-quiet" id="back-btn" hidden>Back</button>
+      <button type="button" class="btn btn-solid" id="next-btn">Continue</button>
+      <button type="submit" class="btn btn-solid" id="generate-btn" hidden>Show my solution</button>
     </div>
+  </form>
+</section>
 
-    <form id="assistant-form" novalidate>
-      <fieldset class="step is-active" data-step="1">
-        <legend>1. What type of business do you run?</legend>
-        <div class="option-grid" role="radiogroup" aria-label="Business type">
-          <label class="option"><input type="radio" name="business" value="salon"><span>💇 Salon / Beauty</span></label>
-          <label class="option"><input type="radio" name="business" value="clinic"><span>🏥 Clinic / Health</span></label>
-          <label class="option"><input type="radio" name="business" value="gym"><span>🏋️ Gym / Fitness</span></label>
-          <label class="option"><input type="radio" name="business" value="restaurant"><span>🍽️ Restaurant / Food</span></label>
-          <label class="option"><input type="radio" name="business" value="agency"><span>🏢 Agency / Services</span></label>
-          <label class="option"><input type="radio" name="business" value="shop"><span>🛍️ Shop / Store</span></label>
-        </div>
-      </fieldset>
+<section class="result" id="result" aria-labelledby="result-title" hidden>
+  <div class="sec-head"><span class="sec-no">02</span><h2 id="result-title">Your solution</h2></div>
+  <p class="result-summary" id="result-summary"></p>
 
-      <fieldset class="step" data-step="2" hidden>
-        <legend>2. What is your biggest problem right now?</legend>
-        <div class="option-grid" role="radiogroup" aria-label="Main problem">
-          <label class="option"><input type="radio" name="problem" value="no-website"><span>🌐 No website / weak online presence</span></label>
-          <label class="option"><input type="radio" name="problem" value="slow-replies"><span>🐢 Slow replies to customers</span></label>
-          <label class="option"><input type="radio" name="problem" value="no-leads"><span>📉 Not enough leads / customers</span></label>
-          <label class="option"><input type="radio" name="problem" value="social-inactive"><span>📱 Social media inactive</span></label>
-          <label class="option"><input type="radio" name="problem" value="manual-booking"><span>🗓️ Manual booking / messy follow-ups</span></label>
-        </div>
-      </fieldset>
+  <article class="block">
+    <h3><span class="no">i.</span> Send this on WhatsApp</h3>
+    <p class="block-note">One tap opens WhatsApp with the message written. You only press send.</p>
+    <pre class="message-box" id="wa-message"></pre>
+    <div class="block-actions">
+      <a class="btn btn-solid" id="wa-link" href="#" target="_blank" rel="noopener">Open in WhatsApp</a>
+      <button type="button" class="btn btn-quiet" data-copy="wa-message">Copy message</button>
+    </div>
+  </article>
 
-      <fieldset class="step" data-step="3" hidden>
-        <legend>3. How do customers contact you today?</legend>
-        <div class="option-grid" role="radiogroup" aria-label="Current contact channel">
-          <label class="option"><input type="radio" name="channel" value="whatsapp"><span>💬 Mostly WhatsApp</span></label>
-          <label class="option"><input type="radio" name="channel" value="calls"><span>📞 Mostly phone calls</span></label>
-          <label class="option"><input type="radio" name="channel" value="social"><span>📸 Instagram / Facebook DMs</span></label>
-          <label class="option"><input type="radio" name="channel" value="walkin"><span>🚶 Mostly walk-ins</span></label>
-        </div>
-      </fieldset>
+  <article class="block">
+    <h3><span class="no">ii.</span> The suggested fix</h3>
+    <div id="solution-outline"></div>
+    <p class="fine">Priced per project and confirmed before work starts. Start small, judge the quality, then grow.</p>
+  </article>
 
-      <fieldset class="step" data-step="4" hidden>
-        <legend>4. What do you want first?</legend>
-        <div class="option-grid" role="radiogroup" aria-label="First priority">
-          <label class="option"><input type="radio" name="priority" value="fast-start"><span>⚡ Fast start — one small task first</span></label>
-          <label class="option"><input type="radio" name="priority" value="full-system"><span>🧩 Full system — website + WhatsApp + social</span></label>
-          <label class="option"><input type="radio" name="priority" value="ongoing-help"><span>🤝 Ongoing help — VA / social media management</span></label>
-        </div>
-        <label class="name-field" for="business-name">Your business name (optional)
-          <input type="text" id="business-name" name="businessName" autocomplete="organization" placeholder="e.g. Noor Salon, Okara">
-        </label>
-      </fieldset>
+  <article class="block">
+    <h3><span class="no">iii.</span> First replies, ready to copy</h3>
+    <p class="block-note">So no customer waits. Replace the [brackets] with your details.</p>
+    <div id="reply-templates"></div>
+  </article>
 
-      <p class="form-error" id="form-error" role="alert" hidden></p>
+  <button type="button" class="btn btn-quiet" id="restart-btn">Start again</button>
+</section>
 
-      <div class="form-actions">
-        <button type="button" class="btn btn-ghost" id="back-btn" hidden>← Back</button>
-        <button type="button" class="btn btn-primary" id="next-btn">Next →</button>
-        <button type="submit" class="btn btn-primary" id="generate-btn" hidden>Generate my solution ✨</button>
-      </div>
-    </form>
-  </section>
+<section id="how">
+  <div class="sec-head"><span class="sec-no">03</span><h2>How the real system works</h2></div>
+  <ol class="steps-list">
+    <li><strong>The customer lands</strong> on your page or profile and taps one clear WhatsApp button.</li>
+    <li><strong>Short questions</strong> collect the service, the time, and the need — before the chat begins.</li>
+    <li><strong>You receive a clean lead</strong> on WhatsApp: the full request, written out, not a vague greeting.</li>
+    <li><strong>The first reply is fast</strong> — ready templates today, AI-assisted replies when you are ready for them.</li>
+    <li><strong>Every lead is tracked</strong> and followed up, so nobody who asked is ever forgotten.</li>
+  </ol>
+</section>
 
-  <section class="result" id="result" aria-labelledby="result-title" hidden>
-    <h2 id="result-title">Your solution is ready ✅</h2>
-    <p class="result-summary" id="result-summary"></p>
-
-    <article class="card">
-      <h3>1) Send this on WhatsApp</h3>
-      <p>One tap opens WhatsApp with your message already written. Just press send.</p>
-      <pre class="message-box" id="wa-message"></pre>
-      <div class="card-actions">
-        <a class="btn btn-whatsapp" id="wa-link" href="#" target="_blank" rel="noopener">💬 Open in WhatsApp</a>
-        <button type="button" class="btn btn-ghost" data-copy="wa-message">Copy message</button>
-      </div>
-    </article>
-
-    <article class="card">
-      <h3>2) Suggested solution outline</h3>
-      <div id="solution-outline"></div>
-      <p class="fine-print">Contact for pricing — final scope and price are confirmed with Ahtisham before any work starts. Start small, judge the quality, then grow.</p>
-    </article>
-
-    <article class="card">
-      <h3>3) First-reply templates for your business</h3>
-      <p>Copy-ready replies so no customer waits. Replace the [brackets] with your details.</p>
-      <div id="reply-templates"></div>
-    </article>
-
-    <button type="button" class="btn btn-ghost" id="restart-btn">↺ Start again</button>
-  </section>
-
-  <section class="how">
-    <h2>How a real system would work for you</h2>
-    <ol>
-      <li><strong>Customer lands</strong> on your page or social profile and taps one clear WhatsApp button.</li>
-      <li><strong>Smart questions</strong> collect what they need — service, time, budget range — before the chat starts.</li>
-      <li><strong>You receive a clean lead</strong> on WhatsApp with the full request, not a vague "hi".</li>
-      <li><strong>Fast first reply</strong> with ready templates (or AI-assisted replies) keeps the customer warm.</li>
-      <li><strong>Follow-up system</strong> — VA support tracks every lead so nobody is forgotten.</li>
-    </ol>
-  </section>
-
-  <section class="about">
-    <h2>Built by Muhammad Ahtisham Irfan</h2>
-    <p>Front-End Developer &amp; Virtual Assistant from Okara, Pakistan. I help small businesses and agencies with clean, fast websites, WhatsApp lead systems, social media management, and reliable remote support.</p>
-    <ul class="about-links">
-      <li><a href="https://github.com/muhammad-ahtisham-irfan" target="_blank" rel="noopener">GitHub — live projects &amp; code</a></li>
-      <li><a href="https://wa.me/923079783046" target="_blank" rel="noopener">WhatsApp — fastest reply</a></li>
-      <li><a href="mailto:ahtishamsoftwaredeveloper@gmail.com">ahtishamsoftwaredeveloper@gmail.com</a></li>
-    </ul>
-  </section>
-</main>
+<section class="about">
+  <div class="sec-head"><span class="sec-no">04</span><h2>Built by Muhammad Ahtisham Irfan</h2></div>
+  <p>Front-End Developer &amp; Virtual Assistant from Okara, Pakistan. Websites, WhatsApp lead systems, social media management, and reliable remote support for small businesses and agencies.</p>
+  <div class="contact-lines">
+    <a href="https://wa.me/923079783046" target="_blank" rel="noopener"><span>WhatsApp</span><span>+92 307 9783046</span></a>
+    <a href="https://github.com/muhammad-ahtisham-irfan" target="_blank" rel="noopener"><span>GitHub</span><span>github.com/muhammad-ahtisham-irfan</span></a>
+    <a href="mailto:ahtishamsoftwaredeveloper@gmail.com"><span>Email</span><span>ahtishamsoftwaredeveloper@gmail.com</span></a>
+  </div>
+</section>
 
 <footer>
-  <p>WhatsApp Lead Assistant — demo project. Sample tool, no real customer data is collected or sent anywhere by this page. The only message sent is the one you choose to send on WhatsApp.</p>
+  <span>WhatsApp Lead Assistant — a demo project.</span>
+  <span>No data is collected. The only message sent is the one you choose to send.</span>
 </footer>
 
+</div>
 <script src="script.js"></script>
 </body>
 </html>
